@@ -1,5 +1,5 @@
 {
-  "version": "1.7.0",
+  "version": "1.8.0",
   "channels": [
     {
       "id": "uy-canal-4",
@@ -9,8 +9,10 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "C4",
       "accent": "#6fd7ca",
-      "streamUrl": "https://www.youtube.com/@Canal4uy",
+      "streamUrl": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
       "isYouTube": true
+      "alternativeUrls":[
+      "https://www.youtube.com/@Canal4uy"
     },
     {
       "id": "uy-canal-5",
@@ -31,10 +33,10 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "C10",
       "accent": "#ff8ca2",
-      "streamUrl": "https://www.canal10.com.uy/contenidos/vivo.html",
+      "streamUrl": "",
       "isYouTube": true,
       "alternativeUrls": [
-        "http://149.18.45.189:80/live/TEMARA/553F7FJS/1410780.m3u8"
+        ""
       ]
     },
     {
@@ -349,6 +351,28 @@
       "logoText": "DS",
       "accent": "#7ebdff",
       "streamUrl": "https://streamvidex.qzz.io/videx/dsportsar/index.m3u8",
+      "isYouTube": false
+    },
+    {
+      "id": "Dsports-dsportsUruguay",
+      "name": "DSports Uruguay",
+      "country": "deportes",
+      "category": "Deportes",
+      "description": "Deportes internacionales en vivo.",
+      "logoText": "DS",
+      "accent": "#7ebdff",
+      "streamUrl": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
+      "isYouTube": false
+    },
+    {
+      "id": "VTV Plus Uruguay",
+      "name": "VTV Plus",
+      "country": "deportes",
+      "category": "Deportes",
+      "description": "Deportes internacionales en vivo.",
+      "logoText": "DS",
+      "accent": "#7ebdff",
+      "streamUrl": "http://186.33.57.100:8000/play/a1st/index.m3u8",
       "isYouTube": false
     },
     {
