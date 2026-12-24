@@ -1,5 +1,5 @@
 {
-  "version": "1.8.0",
+  "version": "1.9.0",
   "channels": [
     {
       "id": "uy-canal-4",
@@ -10,9 +10,10 @@
       "logoText": "C4",
       "accent": "#6fd7ca",
       "streamUrl": "http://186.33.57.100:8000/play/a2s8/index.m3u8",
-      "isYouTube": true
-      "alternativeUrls":[
-      "https://www.youtube.com/@Canal4uy"
+      "isYouTube": false,
+      "alternativeUrls": [
+        "https://www.youtube.com/@Canal4uy"
+      ]
     },
     {
       "id": "uy-canal-5",
@@ -58,7 +59,7 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "LaTele",
       "accent": "#7ebdff",
-      "streamUrl": "https://www.teledoce.com/envivo",
+      "streamUrl": "https://www.youtube.com/channel/UCimPJKAbuM6z6b6DPZz86Mw/live",
       "isYouTube": true,
       "alternativeUrls": [
         "https://www.youtube.com/channel/UCimPJKAbuM6z6b6DPZz86Mw"
@@ -331,16 +332,6 @@
       "alternativeUrls": [
         "http://170.83.16.50/BAND_SPORTS/index.m3u8"
       ]
-    },
-    {
-      "id": "ESPN - Brasil",
-      "name": "ESPN Brasil",
-      "country": "deportes",
-      "category": "Deportes",
-      "description": "Cobertura deportiva internacional.",
-      "logoText": "ESPN Br",
-      "accent": "#b99cff",
-      "streamUrl": "http://181.78.197.59:8000/play/a07z/index.m3u8"
     },
     {
       "id": "sports-dsports",
@@ -810,7 +801,7 @@
       "description": "Historia y cultura.",
       "logoText": "H2",
       "accent": "#6fd7ca",
-      "streamUrl": "http://138.121.15.230:9002/HISTORY-2/index.m3u8",
+      "streamUrl": "https://cdn-6.nxplay.com.br/HISTORY_2/index.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
         "http://181.225.190.242:8000/play/a023",
