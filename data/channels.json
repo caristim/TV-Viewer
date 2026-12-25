@@ -34,11 +34,8 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "C10",
       "accent": "#ff8ca2",
-      "streamUrl": "",
-      "isYouTube": true,
-      "alternativeUrls": [
-        ""
-      ]
+      "streamUrl": "https://www.canal10.com.uy/contenidos/vivo.html",
+      "isYouTube": true
     },
     {
       "id": "uy-canal-11",
@@ -87,7 +84,7 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "TVC",
       "accent": "#65d4d4",
-      "streamUrl": "https://www.youtube.com/@tvciudadim/live",
+      "streamUrl": "https://www.tvciudad.uy",
       "isYouTube": true
     },
     {
@@ -353,7 +350,10 @@
       "logoText": "DS",
       "accent": "#7ebdff",
       "streamUrl": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
-      "isYouTube": false
+      "isYouTube": false,
+      "alternativeUrls": [
+      "http://45.186.254.75:8000/play/a0en/index.m3u8"
+      ]
     },
     {
       "id": "VTV Plus Uruguay",
