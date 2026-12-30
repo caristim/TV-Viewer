@@ -396,6 +396,20 @@
       ]
     },
     {
+      "id": "int-tve-internacional",
+      "name": "TVE Internacional",
+      "country": "internacionales",
+      "category": "Internacionales",
+      "description": "Televisión Española para el mundo.",
+      "logoText": "TVE",
+      "accent": "#ff7e71",
+      "streamUrl": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+      ]
+    },
+    {
       "id": "int-dw",
       "name": "DW",
       "country": "internacionales",
@@ -601,10 +615,7 @@
       "logoText": "AP",
       "accent": "#88b6ff",
       "streamUrl": "http://23.237.104.106:8080/USA_ANIMAL_PLANET/index.m3u8",
-      "isYouTube": false,
-      "alternativeUrls": [
-        "http://unlimited7-cl.dps.live/cnn/cnn.smil/playlist.m3u8"
-      ]
+      "isYouTube": false
     },
     {
       "id": "int-nat-geo",
@@ -636,20 +647,6 @@
       "accent": "#88b6ff",
       "streamUrl": "https://jmp2.uk/plu-681ba2729624e6275efe0044.m3u8",
       "isYouTube": false
-    },
-    {
-      "id": "int-tve-internacional",
-      "name": "TVE Internacional",
-      "country": "internacionales",
-      "category": "Internacionales",
-      "description": "Televisión Española para el mundo.",
-      "logoText": "TVE",
-      "accent": "#ff7e71",
-      "streamUrl": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
-      "isYouTube": false,
-      "alternativeUrls": [
-        "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
-      ]
     },
     {
       "id": "br-bandnews",
@@ -699,6 +696,20 @@
       ]
     },
     {
+      "id": "br-record",
+      "name": "Record",
+      "country": "brasil",
+      "category": "Brasil",
+      "description": "Programación general brasileña.",
+      "logoText": "REC",
+      "accent": "#ff8ca2",
+      "streamUrl": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "http://45.190.28.50/RECORD/index.m3u8"
+      ]
+    },
+    {
       "id": "br-globo-news",
       "name": "Globo News",
       "country": "brasil",
@@ -708,6 +719,23 @@
       "accent": "#b99cff",
       "streamUrl": "http://79.127.238.228:14093/",
       "isYouTube": false
+    },
+    {
+      "id": "br-globo",
+      "name": "Globo",
+      "country": "brasil",
+      "category": "Brasil",
+      "description": "Noticias, novelas y entretenimiento.",
+      "logoText": "GLO",
+      "accent": "#9ce48d",
+      "streamUrl": "https://signal.teleon.live/play/GxY2akI0WkGhmjbd0L6jBZSpDPzOjzwGLdYp3KIhp6hdxj3AB0Xx6B7VVRsxrV6wvcUloi2oBpFjiJxdfoXbt2yxUSNm6Vr5FTDs1GE.m3u8?token=test",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "http://79.127.238.228:14173",
+        "http://45.190.28.50/GLOBO_HD/index.m3u8",
+        "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq",
+        "http://186.219.52.187/gazeta/index.m3u8"
+      ]
     },
     {
       "id": "br-cnn-brasil-hd",
@@ -722,20 +750,6 @@
       "alternativeUrls": [
         "https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-960x540/playlist.m3u8",
         "https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-640x360/playlist.m3u8"
-      ]
-    },
-    {
-      "id": "br-record",
-      "name": "Record",
-      "country": "brasil",
-      "category": "Brasil",
-      "description": "Programación general brasileña.",
-      "logoText": "REC",
-      "accent": "#ff8ca2",
-      "streamUrl": "http://200.77.176.130:8000/udp/224.0.0.4:49152",
-      "isYouTube": false,
-      "alternativeUrls": [
-        "http://45.190.28.50/RECORD/index.m3u8"
       ]
     },
     {
@@ -767,23 +781,6 @@
         "https://cdn.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/playlist.m3u8",
         "https://cdn.live.br1.jmvstream.com/w/LVW-10801/LVW10801_Xvg4R0u57n/chunklist.m3u8",
         "http://45.190.28.50/SBT_HD/index.m3u8"
-      ]
-    },
-    {
-      "id": "br-globo",
-      "name": "Globo",
-      "country": "brasil",
-      "category": "Brasil",
-      "description": "Noticias, novelas y entretenimiento.",
-      "logoText": "GLO",
-      "accent": "#9ce48d",
-      "streamUrl": "https://signal.teleon.live/play/GxY2akI0WkGhmjbd0L6jBZSpDPzOjzwGLdYp3KIhp6hdxj3AB0Xx6B7VVRsxrV6wvcUloi2oBpFjiJxdfoXbt2yxUSNm6Vr5FTDs1GE.m3u8?token=test",
-      "isYouTube": false,
-      "alternativeUrls": [
-        "http://79.127.238.228:14173",
-        "http://45.190.28.50/GLOBO_HD/index.m3u8",
-        "https://cdn-sp2.satlabscloud.com.br/RBS_HD/index.m3u8?token=Mw3YKkujzIi9hYQJ6kAQjQvly2VdBNuGPjHOq",
-        "http://186.219.52.187/gazeta/index.m3u8"
       ]
     },
     {
