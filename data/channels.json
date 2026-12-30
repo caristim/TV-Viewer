@@ -1,5 +1,5 @@
 {
-  "version": "1.9.0",
+  "version": "1.9.1",
   "channels": [
     {
       "id": "uy-canal-4",
@@ -34,8 +34,11 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "C10",
       "accent": "#ff8ca2",
-      "streamUrl": "https://www.canal10.com.uy/contenidos/vivo.html",
-      "isYouTube": true
+      "streamUrl": "",
+      "isYouTube": true,
+      "alternativeUrls": [
+        ""
+      ]
     },
     {
       "id": "uy-canal-11",
@@ -84,7 +87,7 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "TVC",
       "accent": "#65d4d4",
-      "streamUrl": "https://www.tvciudad.uy",
+      "streamUrl": "https://www.youtube.com/@tvciudadim/live",
       "isYouTube": true
     },
     {
@@ -352,7 +355,7 @@
       "streamUrl": "http://186.33.57.100:8000/play/a2o3/index.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
-      "http://45.186.254.75:8000/play/a0en/index.m3u8"
+        "http://45.186.254.75:8000/play/a0en/index.m3u8"
       ]
     },
     {
@@ -498,9 +501,10 @@
       "description": "Actualidad y documentales.",
       "logoText": "HTV",
       "accent": "#ffb773",
-      "streamUrl": "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
+      "streamUrl": "https://live.presstv.co.uk/hls/hispantv_5_482/index.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
+        "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
         "https://live.presstv.ir/hls/hispantv_5_482/index.m3u8"
       ]
     },
@@ -641,8 +645,11 @@
       "description": "Televisión Española para el mundo.",
       "logoText": "TVE",
       "accent": "#ff7e71",
-      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8",
-      "isYouTube": false
+      "streamUrl": "https://rtvelivestream-rtveplayplus.rtve.es/rtvesec/int/tvei_ame_main_1080.m3u8",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "https://rtvelivestream.rtve.es/rtvesec/24h/24h_main_dvr.m3u8"
+      ]
     },
     {
       "id": "br-bandnews",
@@ -710,9 +717,10 @@
       "description": "Noticias brasileñas en alta definición.",
       "logoText": "CNN",
       "accent": "#ff7e71",
-      "streamUrl": "https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-960x540/playlist.m3u8",
+      "streamUrl": "https://cdn-6.nxplay.com.br/CNN_BRASIL/index.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
+        "https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-960x540/playlist.m3u8",
         "https://d25usgadhphvwi.cloudfront.net/hls/stv-plus-640x360/playlist.m3u8"
       ]
     },
