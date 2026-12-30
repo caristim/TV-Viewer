@@ -34,11 +34,8 @@
       "description": "Señal de televisión uruguaya.",
       "logoText": "C10",
       "accent": "#ff8ca2",
-      "streamUrl": "",
-      "isYouTube": true,
-      "alternativeUrls": [
-        ""
-      ]
+      "streamUrl": "https://ddycmnicl95kp.cloudfront.net/live/ja5k3h31wv9r/master.m3u8",
+      "isYouTube": false
     },
     {
       "id": "uy-canal-11",
@@ -137,7 +134,7 @@
       "description": "Cobertura deportiva adicional.",
       "logoText": "E3",
       "accent": "#ff6666",
-      "streamUrl": "https://barinaslive1.boldmss.com/ESPN_3/ESPN_3.isml/ESPN_3.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a01l/index.m3u8",
       "isYouTube": false
     },
     {
@@ -237,7 +234,7 @@
       "description": "Deportes internacionales en vivo.",
       "logoText": "EXTRA",
       "accent": "#ff3333",
-      "streamUrl": "https://barinaslive1.boldmss.com/ESPN/ESPN.isml/ESPN.mpd",
+      "streamUrl": "http://38.134.250.110:8000/play/a01a/index.m3u8",
       "isYouTube": false
     },
     {
@@ -456,7 +453,7 @@
       "description": "Actualidad y noticias de Portugal.",
       "logoText": "CNN",
       "accent": "#f4b45f",
-      "streamUrl": "https://github.com/LITUATUI/M3UPT/raw/main/M3U/CNN_Portugal.m3u8",
+      "streamUrl": "https://github.com/thomraider12/canaistvpt/raw/main/m3u8s/cnnpt.m3u8",
       "isYouTube": false
     },
     {
@@ -467,7 +464,7 @@
       "description": "Información europea e internacional.",
       "logoText": "EU",
       "accent": "#9ce48d",
-      "streamUrl": "https://jmp2.uk/plu-60d3583ef310610007fb02b1.m3u8",
+      "streamUrl": "https://69c8e7fb.wurl.com/master/f36d25e7e52f1ba8d7e56eb859c636563214f541/WGlhb21pLWV1X0V1cm9uZXdzU3BhbmlzaF9ITFM/playlist.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
         "https://iptv.bitred.cl/euronews/index.m3u8",
@@ -504,7 +501,7 @@
       "description": "Noticias internacionales.",
       "logoText": "CGTN",
       "accent": "#7ebdff",
-      "streamUrl": "http://190.108.83.69:8000/play/a07h/index.m3u8",
+      "streamUrl": "https://espanol-liveali.cgtn.com/hls/LSveOGBaBw41Ea7ukkVAUdKQ220802LSTexu6xAuFH8VZNBLE1ZNEa220802cd/playlist.m3u8",
       "isYouTube": false
     },
     {
@@ -515,7 +512,7 @@
       "description": "Actualidad y documentales.",
       "logoText": "HTV",
       "accent": "#ffb773",
-      "streamUrl": "https://live.presstv.co.uk/hls/hispantv_5_482/index.m3u8",
+      "streamUrl": "https://live.presstv.co.uk/hls/hispantv.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
         "https://cdnlive.presstv.ir/live/smil:live.smil/playlist.m3u8",
@@ -524,28 +521,13 @@
     },
     {
       "id": "int-catalunya",
-      "name": "Catalunya",
+      "name": "Canal 4 Catalunya",
       "country": "internacionales",
       "category": "Internacionales",
-      "description": "Programación de Cataluña.",
-      "logoText": "CAT",
+      "description": "Señal de televisión de Cataluña.",
+      "logoText": "C4",
       "accent": "#9ce48d",
-      "streamUrl": "https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_720.m3u8",
-      "isYouTube": false,
-      "alternativeUrls": [
-        "https://ztnr.rtve.es/ztnr/4952053.m3u8",
-        "https://rtvelivestream.rtve.es/rtvesec/cat/24h_cat_main_dvr.m3u8"
-      ]
-    },
-    {
-      "id": "int-3cat-info",
-      "name": "3Cat Info",
-      "country": "internacionales",
-      "category": "Internacionales",
-      "description": "Canal de noticias de Cataluña.",
-      "logoText": "3CAT",
-      "accent": "#9ce48d",
-      "streamUrl": "https://directes-tv-int.3catdirectes.cat/live-origin/canal324-hls/master.m3u8",
+      "streamUrl": "https://5caf24a595d94.streamlock.net:1937/8014/8014/playlist.m3u8",
       "isYouTube": false
     },
     {
