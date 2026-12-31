@@ -1,5 +1,5 @@
 {
-  "version": "1.9.1",
+  "version": "1.9.2",
   "channels": [
     {
       "id": "uy-canal-4",
@@ -109,8 +109,11 @@
       "description": "Deportes internacionales en vivo.",
       "logoText": "ESPN",
       "accent": "#ff3333",
-      "streamUrl": "http://181.78.197.59:8000/play/a07z/index.m3u8",
-      "isYouTube": false
+      "streamUrl": "http://85.237.89.160:9590/usa-s/ESPN-HD/index.m3u8",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "http://181.78.197.59:8000/play/a07z/index.m3u8"
+      ]
     },
     {
       "id": "sports-espn2",
@@ -145,9 +148,10 @@
       "description": "Cobertura deportiva adicional.",
       "logoText": "E4",
       "accent": "#ff8c8c",
-      "streamUrl": "http://181.78.197.59:8000/play/a07n/index.m3u8",
+      "streamUrl": "http://38.250.174.39:8199/play/a03i/index.m3u8",
       "isYouTube": false,
       "alternativeUrls": [
+        "http://181.78.197.59:8000/play/a07n/index.m3u8",
         "https://barinaslive1.boldmss.com/ESPN_4/ESPN_4.isml/ESPN_4.m3u8"
       ]
     },
@@ -256,8 +260,11 @@
       "description": "Fútbol y programación deportiva.",
       "logoText": "GOL",
       "accent": "#f4b45f",
-      "streamUrl": "http://177.234.249.178:8888/GOLTV/index.m3u8",
-      "isYouTube": false
+      "streamUrl": "http://23.237.104.106:8080/USA_GOLTV/index.m3u8",
+      "isYouTube": false,
+      "alternativeUrls": [
+        "http://177.234.249.178:8888/GOLTV/index.m3u8"
+      ]
     },
     {
       "id": "sports-tyc-sports",
